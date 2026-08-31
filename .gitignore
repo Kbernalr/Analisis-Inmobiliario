@@ -12,13 +12,20 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Datos
-data/
+# Datos (se descargan por código desde el notebook)
+data/*
+!data/README.md
 *.csv
 *.geojson
 *.zip
 *.parquet
 *.xlsx
+
+# Imágenes exportadas
+*.png
+
+# Notebook original de la prueba (sin desarrollar)
+Copy of Prueba Data Science v2.ipynb
 
 # Archivos temporales
 *.tmp

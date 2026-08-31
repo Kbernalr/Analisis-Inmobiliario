@@ -1,0 +1,31 @@
+# Dependencias del análisis inmobiliario - Bogotá
+# Sin versiones fijas para que funcione también en Colab y en Conda.
+# Para reproducir el entorno exacto de desarrollo usar `uv sync` (ver README.md).
+
+# Datos y cálculo
+pandas
+numpy
+scipy
+
+# Visualización
+matplotlib
+seaborn
+
+# Geoespacial
+geopandas
+pyogrio
+mapclassify
+
+# Análisis espacial (I de Moran / LISA)
+esda
+libpysal
+
+# Modelado (punto 5)
+lightgbm
+scikit-learn
+
+# Inferencia causal (puntos 7 y 8)
+statsmodels
+
+# Entorno de ejecución
+jupyter

@@ -1,0 +1,23 @@
+[project]
+name = "analisis-inmobiliario"
+version = "0.1.0"
+description = "Análisis exploratorio, espacial, predictivo y causal del mercado inmobiliario en Bogotá"
+readme = "README.md"
+requires-python = ">=3.12"
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "seaborn",
+    "geopandas",
+    "pyogrio",
+    "mapclassify",
+    "esda",
+    "libpysal",
+    "lightgbm",
+    "scikit-learn",
+    "statsmodels",
+    "jupyter",
+]
